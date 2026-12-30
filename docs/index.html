@@ -77,7 +77,7 @@ dt{color:var(--soft);font-size:14px}dd{margin:0;font-weight:800}
 .go a.main{background:var(--sea);color:#fff;text-decoration:none;border-radius:26px;padding:13px 26px;font-weight:800}
 .go a.main:hover{background:var(--deep)}
 footer{max-width:760px;margin:0 auto;padding:0 20px 50px;color:var(--foam);font-size:14px;text-align:center}
-@media(max-width:640px){header{padding-top:20px}.tools{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;text-align:left}.tools label{flex-direction:column;align-items:stretch;gap:3px;min-width:0}.tools select{width:100%;height:42px;font-size:16px}.tools button{grid-column:1/-1}
+@media(max-width:640px){header{padding-top:20px}.tools{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;text-align:left}.tools label{flex-direction:column;align-items:stretch;gap:3px;min-width:0}.tools select{width:100%;height:42px;font-size:16px}.tools button{align-self:end;height:42px}
  main{padding-top:16px}.face{width:78px;height:78px}td:nth-child(3),th:nth-child(3),td:nth-child(5),th:nth-child(5),td:nth-child(7),th:nth-child(7){display:none}
  .head{padding:18px 78px 14px 16px}.head h2{font-size:20px}.gate{margin:0 16px}dl,.text{margin-left:16px;margin-right:16px}.go{padding:20px 16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -95,6 +95,7 @@ footer{max-width:760px;margin:0 auto;padding:0 20px 50px;color:var(--foam);font-
 <div class="tools">
 <label>Order <select id="sort"><option value="created">Newest ports</option><option value="date">Latest release</option><option value="stars">Most stars on GitHub</option><option value="year">Newest original games</option><option value="old">Oldest original games</option><option value="name">A to Z</option></select></label>
 <label>Genre <select id="genre"><option value="">All genres</option></select></label>
+<label>State <select id="state"><option value="">Any</option></select></label>
 <label>Age rating <select id="rating"><option value="">Any</option></select></label>
 <label>AI <select id="ai"><option value="">All ports</option><option value="Human-made">Human-made only</option><option value="no">Without AI-made ports</option></select></label>
 <button id="view" type="button">Show as a table</button>
@@ -104,20 +105,22 @@ footer{max-width:760px;margin:0 auto;padding:0 20px 50px;color:var(--foam);font-
 <footer>
 <p><span id="when"></span>There are no game files here and no links to any. You need your own copy of a game.<br>
 A port is missing? <a href="https://github.com/ShadowKingPSV/VitaPorts/issues/new?template=add.yml">Add it</a>. Something is wrong? <a href="https://github.com/ShadowKingPSV/VitaPorts/issues/new?template=fix.yml">Tell us</a>.</p>
-<p>The ports, their icons and pictures are the work of their authors. Data: <a href="https://github.com/robin994/NeoVitaDB-Catalog">NeoVitaDB catalogue</a>, <a href="https://www.rinnegatamante.eu/vitadb/#/ports">VitaDB</a>, which has its own list of ports, <a href="https://github.com/DrDecki/VitaHomebrewDB">VitaHomebrewDB</a> by DrDecki, GitHub, <a href="https://www.wikidata.org/">Wikidata</a> for the age ratings and many genres. An age rating is the one of the original game, where it is known. This page has nothing to do with Sony or the publishers of the games.</p>
+<p>The ports, their icons and pictures are the work of their authors. Data: <a href="https://github.com/robin994/NeoVitaDB-Catalog">NeoVitaDB catalogue</a>, <a href="https://www.rinnegatamante.eu/vitadb/#/ports">VitaDB</a>, which has its own list of ports, <a href="https://github.com/DrDecki/VitaHomebrewDB">VitaHomebrewDB</a> by DrDecki, GitHub, <a href="https://www.wikidata.org/">Wikidata</a> for the age ratings and many genres. An age rating is the one of the original game, where it is known. The state of a port is what its author says, not a test of ours. This page has nothing to do with Sony or the publishers of the games.</p>
 </footer>
 <dialog id="area" aria-labelledby="title"><button id="peel" type="button" aria-label="Close"><span aria-hidden="true">✕</span></button><div id="body"></div></dialog>
 <script>
 const $=s=>document.querySelector(s),el=(t,p={},...c)=>{const e=Object.assign(document.createElement(t),p);e.append(...c.filter(x=>x!=null));return e};
 const TINT=['#e0644a','#d9932f','#4f9a5b','#2f8fb8','#7a6cc4','#b85c93','#3c7f8f','#c2784d'],MONTH='January February March April May June July August September October November December'.split(' ');
+const STATE={end:'Playable to the end',playable:'Playable',problems:'Playable with problems',early:'Early or experimental'};
+const need=p=>p.needs?(p.needs==='see page'?'See the page of the port':p.needs+' version of the game')+(p.region?', '+p.region:'')+(p.edition?' ('+p.edition+')':''):p.region||p.edition?[p.region,p.edition].filter(Boolean).join(', '):p.group==='free'?'Nothing stated':'';
 const kind=(p,g)=>p.genres.includes(g)||g==='Shooter'&&p.genres.includes('First-person shooter');
-let P=[],G=[],S={q:'',group:'',sort:'created',ai:'',genre:'',rating:'',table:false},shown=[],done=0,watch;
+let P=[],G=[],S={q:'',group:'',sort:'created',ai:'',genre:'',rating:'',state:'',table:false},shown=[],done=0,watch;
 const day=d=>d?+d.slice(8)+' '+MONTH[+d.slice(5,7)-1]+' '+d.slice(0,4):'',fresh=p=>p.created&&Date.now()-Date.parse(p.created)<30*864e5;
 function face(p){const f=el('span',{className:'face'});let h=0;for(const c of p.name)h=(h*31+c.charCodeAt(0))>>>0;f.style.background=TINT[h%TINT.length];
  const t=p.name.replace(/^the /i,'').split(/[\s:]+/).filter(w=>/[a-z0-9]/i.test(w)).slice(0,2).map(w=>w.replace(/[^\p{L}\p{N}]/gu,'')[0]||'').join('').toUpperCase();
  if(p.icon){const i=el('img',{src:p.icon,alt:'',loading:'lazy',decoding:'async'});i.onerror=()=>i.replaceWith(t);f.append(i)}else f.append(t);return f}
 function pick(){const w=S.q.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/\s+/).filter(Boolean);
- shown=P.filter(p=>(!S.group||p.group===S.group)&&(!S.genre||kind(p,S.genre))&&(!S.rating||p.rating===S.rating)&&(!S.ai||(S.ai==='no'?p.ai!=='AI-made':p.ai===S.ai))&&w.every(x=>p.find.includes(x)));
+ shown=P.filter(p=>(!S.group||p.group===S.group)&&(!S.genre||kind(p,S.genre))&&(!S.rating||p.rating===S.rating)&&(!S.state||p.state===S.state)&&(!S.ai||(S.ai==='no'?p.ai!=='AI-made':p.ai===S.ai))&&w.every(x=>p.find.includes(x)));
  const k=S.sort;shown.sort(k==='name'?(a,b)=>a.key<b.key?-1:1:k==='stars'?(a,b)=>b.stars-a.stars:k==='year'?(a,b)=>(b.year||0)-(a.year||0):k==='old'?(a,b)=>(a.year||9999)-(b.year||9999):(a,b)=>(b[k]||b.date||'')<(a[k]||a.date||'')?-1:1);draw()}
 function draw(){const o=$('#out');o.replaceChildren();done=0;watch&&watch.disconnect();
  $('#view').textContent=S.table?'Show as bubbles':'Show as a table';
@@ -137,20 +140,20 @@ function open(p,push=true){const b=$('#body');b.replaceChildren();const g=G.find
   const dots=()=>{d.replaceChildren();if(s.children.length>1)[...s.children].forEach((_,k)=>{const c=el('button',{type:'button',ariaLabel:'Picture '+(k+1)});c.onclick=()=>go(k);d.append(c)});mark()};
   p.shots.forEach((u,k)=>{const i=el('img',{alt:'Screenshot '+(k+1)+' of '+p.name,loading:k?'lazy':'eager',decoding:'async',draggable:false});i.onerror=()=>{i.remove();s.children.length?dots():t.remove()};i.src=u;s.append(i)});
   s.onscroll=mark;s.onkeydown=e=>{const m={ArrowRight:1,ArrowLeft:-1}[e.key];if(m){e.preventDefault();go(at()+m)}};dots();b.append(t)}
- const f=el('dl');for(const [k,v] of [['Original game',p.game||p.year?(p.game||p.name)+(p.year?' ('+p.year+')':''):''],['Genre',p.genres.join(', ')],['Age rating (ESRB)',p.rating],['You need',p.needs?(p.needs==='see page'?'See the page of the port':p.needs+' version of the game'):p.group==='free'?'Nothing stated':''],['Version',p.version],['Updated',p.closed?'Closed by its author':day(p.date)],['AI',p.ai||'Nothing stated']])if(v)f.append(el('div',{},el('dt',{},k),el('dd',{},v)));b.append(f);
- const t=el('div',{className:'text'});if(p.about)t.append(el('p',{},p.about));if(p.requirements)t.append(el('h3',{},'Before you install'),el('p',{},p.requirements));b.append(t);
+ const f=el('dl');for(const [k,v] of [['Original game',p.game||p.year?(p.game||p.name)+(p.year?' ('+p.year+')':''):''],['Genre',p.genres.join(', ')],['Age rating (ESRB)',p.rating],['You need',need(p)],['State',STATE[p.state]||'Nothing stated'],['Version',p.version],['Updated',p.closed?'Closed by its author':day(p.date)],['AI',p.ai||'Nothing stated']])if(v)f.append(el('div',{},el('dt',{},k),el('dd',{},v)));b.append(f);
+ const t=el('div',{className:'text'});if(p.about)t.append(el('p',{},p.about));if(p.quote)t.append(el('h3',{},'The author says'+(p.about_version?' about '+p.about_version:'')),el('p',{},p.quote));if(p.requirements)t.append(el('h3',{},'Before you install'),el('p',{},p.requirements));b.append(t);
  b.append(el('div',{className:'go'},p.repo||p.page?el('a',{className:'main',href:p.repo?'https://github.com/'+p.repo:p.page,target:'_blank',rel:'noopener'},p.repo||!p.page.includes('/vitadb/')?'Open the page of the port':'Open its page in VitaDB'):el('span',{},'Its author has no public page. VitaDB and NeoVitaDB on the console install it.')));
  const a=$('#area');a.open||a.showModal();a.scrollTop=0;push&&history.replaceState(0,'','#'+encodeURIComponent(p.id))}
 $('#peel').onclick=()=>$('#area').close();$('#area').onclick=e=>{if(e.target===e.currentTarget)e.currentTarget.close()};$('#area').addEventListener('close',()=>history.replaceState(0,'',location.pathname+location.search));
 let wait;$('#q').oninput=e=>{clearTimeout(wait);wait=setTimeout(()=>{S.q=e.target.value;pick()},120)};
-$('#sort').onchange=e=>{S.sort=e.target.value;pick()};for(const k of ['ai','genre','rating'])$('#'+k).onchange=e=>{S[k]=e.target.value;pick()};$('#view').onclick=()=>{S.table=!S.table;draw()};
+$('#sort').onchange=e=>{S.sort=e.target.value;pick()};for(const k of ['ai','genre','rating','state'])$('#'+k).onchange=e=>{S[k]=e.target.value;pick()};$('#view').onclick=()=>{S.table=!S.table;draw()};
 let old=innerWidth;addEventListener('resize',()=>{if(innerWidth!==old){old=innerWidth;S.table||draw()}});
 fetch('ports.json').then(r=>r.json()).then(d=>{G=d.groups;P=d.ports;for(const p of P){p.key=p.name.toLowerCase().replace(/^(the|a) /,'');p.genres=p.genres||[];p.find=(p.name+' '+(p.game||'')+' '+p.by+' '+p.needs).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
  $('#lead').textContent=P.length.toLocaleString('en')+' game ports for the PlayStation Vita, with their authors, what you need to play them and their latest release.';$('#when').textContent='Updated on '+day(d.updated)+'. ';
  const n=$('#groups');for(const [k,t] of [['','All'],...G]){const c=k?P.filter(p=>p.group===k).length:P.length,b=el('button',{type:'button'},k?t.replace(/ games$/,'').replace('Console, handheld and arcade','Console and arcade').replace('Games that need other files','Other files'):t,el('span',{},c.toLocaleString('en')));b.setAttribute('aria-pressed',!k);
  b.onclick=()=>{S.group=k;[...n.children].forEach(x=>x.setAttribute('aria-pressed',x===b));pick()};n.append(b)}
- const count=(k,list)=>{for(const t of list){const c=P.filter(p=>k==='genre'?kind(p,t):p.rating===t).length;if(c)$('#'+k).append(el('option',{value:t},({'First-person shooter':'First-person shooter / FPS','Shooter':'Shooter, all kinds'}[t]||t)+' ('+c+')'))}};
- count('genre',[...new Set(P.flatMap(p=>p.genres))].sort());count('rating',['Everyone','Everyone 10+','Teen','Mature 17+','Adults Only 18+']);
+ const count=(k,list)=>{for(const t of list){const c=P.filter(p=>k==='genre'?kind(p,t):p[k]===t).length;if(c)$('#'+k).append(el('option',{value:t},({'First-person shooter':'First-person shooter / FPS','Shooter':'Shooter, all kinds',...STATE}[t]||t)+' ('+c+')'))}};
+ count('genre',[...new Set(P.flatMap(p=>p.genres))].sort());count('state',Object.keys(STATE));count('rating',['Everyone','Everyone 10+','Teen','Mature 17+','Adults Only 18+']);
  const u=new URLSearchParams(location.search);if(u.get('q')){S.q=u.get('q');$('#q').value=S.q}if(u.get('view')==='table')S.table=true;pick();
  const h=decodeURIComponent(location.hash.slice(1)),p=h&&P.find(x=>x.id===h);p&&open(p,false)}).catch(()=>{$('#out').append(el('p',{id:'none'},'The list did not load. Reload the page, or read it on GitHub.'))});
 </script>
