@@ -7,8 +7,8 @@
 </p>
 
 <table>
-<tr><td width="279" align="center"><a href="#new">✨ New ports</a><br>the last 15</td><td width="279" align="center"><a href="#updated">🔄 Latest updates</a><br>the last 15</td><td width="279" align="center"><a href="#android">📱 Android games</a><br>303</td></tr>
-<tr><td width="279" align="center"><a href="#pc">🖥️ PC games</a><br>357</td><td width="279" align="center"><a href="#console">🎮 Console, handheld and arcade games</a><br>182</td><td width="279" align="center"><a href="#ios">🍎 iOS games</a><br>51</td></tr>
+<tr><td width="279" align="center"><a href="#new">✨ New ports</a><br>the last 15</td><td width="279" align="center"><a href="#updated">🔄 Latest updates</a><br>the last 15</td><td width="279" align="center"><a href="#android">📱 Android games</a><br>302</td></tr>
+<tr><td width="279" align="center"><a href="#pc">🖥️ PC games</a><br>358</td><td width="279" align="center"><a href="#console">🎮 Console, handheld and arcade games</a><br>182</td><td width="279" align="center"><a href="#ios">🍎 iOS games</a><br>51</td></tr>
 <tr><td width="279" align="center"><a href="#own">📂 Games that need other files</a><br>53</td><td width="279" align="center"><a href="#free">🧩 Other ports</a><br>284</td><td width="279" align="center"><a href="#older">🗃️ Ports without a page</a><br>6</td></tr>
 </table>
 
@@ -317,7 +317,6 @@ These ports run the code of the Android version. You need the files of your own 
 <tr><td><a href="https://github.com/MetalSyntax/Shadow-Guardian-vita">Shadow Guardian</a></td><td>MetalSyntax</td><td>Android</td><td>v1.4</td><td>🟡 2026‑09‑27</td><td align="center"></td></tr>
 <tr><td><a href="https://www.rinnegatamante.eu/vitadb/#/info/2124">Shadowgun</a></td><td>MRKane</td><td>Android</td><td>v.1.0</td><td>🟢 2026‑12‑22</td><td align="center"></td></tr>
 <tr><td><a href="https://www.rinnegatamante.eu/vitadb/#/info/1820">Shantae Risky's Revenge</a></td><td>yizhigai &amp; SpriteLisen &amp; KAAAsS</td><td>Android</td><td>v.1.2</td><td>🟢 2026‑12‑11</td><td align="center"></td></tr>
-<tr><td><a href="https://github.com/Botarguirix/ShotgunK2Vita">ShotgunK2Vita</a></td><td>Botarguirix</td><td>Android</td><td>v1.0.2</td><td>🟢 2026‑12‑21</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/LokiDSx/SilentHill-Mobile-Vita">Silent Hill: The Escape (3D)</a></td><td>LokiDSx</td><td>Android</td><td>v1.1.1</td><td>🟢 2026‑12‑23</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/Thousandsum4452/tsto-vita">The Simpsons: Tapped Out</a></td><td>Thousandsum44​52</td><td>Android</td><td>v0.5.5</td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/retromodding90/sky-gamblers-air-supremacy">Sky Gamblers: Air Supremacy</a></td><td>retromodding90</td><td>Android</td><td>v1.1</td><td>🟢 2026‑10‑11</td><td align="center"></td></tr>
@@ -635,7 +634,7 @@ You need the files of your own PC copy.
 <tr><td><a href="https://github.com/syah96-my/RBO-Vita">Ragnarok Battle Offline</a></td><td>syah96-my</td><td>PC</td><td>v1.0.2</td><td>🟢 2026‑12‑28</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/Anvi097/xsystem4">Rance 01: Quest for Hikari</a></td><td>Anvi097</td><td>PC</td><td>v1.00</td><td>🟢 2026‑12‑06</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/Paxrisen/Raptor-Vita-Port">Raptor</a></td><td>Paxrisen</td><td>PC</td><td>v1.5</td><td>🟢 2026‑11‑27</td><td align="center">🤖</td></tr>
-<tr><td><a href="https://github.com/Tolstovku/recettear-vita">Recettear</a></td><td>Tolstovku</td><td>PC</td><td>v1.0</td><td>🟢 2026‑12‑25</td><td align="center">🤖</td></tr>
+<tr><td><a href="https://github.com/Tolstovku/recettear-vita">Recettear</a></td><td>Tolstovku</td><td>PC</td><td>v1.1</td><td>🟢 2026‑12‑30</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/eHerbaciarz/reclaw-engine">ReClaw</a></td><td>eHerbaciarz</td><td>PC</td><td></td><td>🟢 2026‑12‑20</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/enriquesomolinos/REminiscence-Vita">REminiscence</a></td><td>enriquesomolino​s</td><td>PC</td><td>v0.4.2</td><td>⚪ 2016‑10‑24</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/TheGh0stShip/RenegadeVita">Renegade</a></td><td>TheGh0stShip</td><td>PC</td><td>v3.5</td><td>🟢 2026‑12‑24</td><td align="center"></td></tr>
@@ -669,6 +668,7 @@ You need the files of your own PC copy.
 <tr><td><a href="https://github.com/Northfear/systemshock-vita">Shockolate</a></td><td>Northfear</td><td>PC</td><td>v0.8.2</td><td>⚪ 2022‑02‑21</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/Botarguirix/ShogunShowdownVita">Shogun Showdown</a></td><td>Botarguirix</td><td>PC</td><td>v1.0.3</td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
 <tr><td><a href="https://gitlab.com/tupher22/a-short-hike-vita">A Short Hike</a></td><td>tupher22</td><td>PC</td><td>v1.1</td><td>🟢 2026‑12‑27</td><td align="center">🤖</td></tr>
+<tr><td><a href="https://github.com/Botarguirix/ShotgunK2Vita">ShotgunK2Vita</a></td><td>Botarguirix</td><td>PC</td><td>v1.0.2</td><td>🟢 2026‑12‑21</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/AngeloGalav/sh2-vita">Silent Hill 2</a></td><td>AngeloGalav</td><td>PC</td><td>v0.8.1</td><td>🟢 2026‑12‑30</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/alejonaranjo94-dev/sh2-vita">Silent Hill 2 (sh23ds)</a></td><td>alejonaranjo94-dev</td><td>PC</td><td>v.0.1.1</td><td>🟢 2026‑11‑11</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/AngeloGalav/sh3-vita">Silent Hill 3</a></td><td>AngeloGalav</td><td>PC</td><td>v0.2.0</td><td>🟢 2026‑12‑26</td><td align="center">✍️</td></tr>
