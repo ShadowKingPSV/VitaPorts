@@ -3,12 +3,12 @@
 <p align="center"><a href="https://shadowkingpsv.github.io/VitaPorts/"><img src="docs/banner.png" alt="VitaPorts: every game port for the PlayStation Vita" width="838"></a></p>
 
 <p align="center">
-<b>1236 ports</b> &nbsp;·&nbsp; updated 30 December 2026 &nbsp;·&nbsp; <a href="https://shadowkingpsv.github.io/VitaPorts/"><b>open the website</b></a> to search, filter by genre, state or age rating and see pictures
+<b>1237 ports</b> &nbsp;·&nbsp; updated 30 December 2026 &nbsp;·&nbsp; <a href="https://shadowkingpsv.github.io/VitaPorts/"><b>open the website</b></a> to search, filter by genre, state or age rating and see pictures
 </p>
 
 <table>
 <tr><td width="279" align="center"><a href="#new">✨ New ports</a><br>the last 15</td><td width="279" align="center"><a href="#updated">🔄 Latest updates</a><br>the last 15</td><td width="279" align="center"><a href="#android">📱 Android games</a><br>302</td></tr>
-<tr><td width="279" align="center"><a href="#pc">🖥️ PC games</a><br>358</td><td width="279" align="center"><a href="#console">🎮 Console, handheld and arcade games</a><br>182</td><td width="279" align="center"><a href="#ios">🍎 iOS games</a><br>51</td></tr>
+<tr><td width="279" align="center"><a href="#pc">🖥️ PC games</a><br>358</td><td width="279" align="center"><a href="#console">🎮 Console, handheld and arcade games</a><br>183</td><td width="279" align="center"><a href="#ios">🍎 iOS games</a><br>51</td></tr>
 <tr><td width="279" align="center"><a href="#own">📂 Games that need other files</a><br>53</td><td width="279" align="center"><a href="#free">🧩 Other ports</a><br>284</td><td width="279" align="center"><a href="#older">🗃️ Ports without a page</a><br>6</td></tr>
 </table>
 
@@ -808,6 +808,7 @@ Mostly decompilations. You need your own dump of the game.
 <tr><td><a href="https://github.com/vitarchy/fifa-street-2-xbox-vita">FIFA Street 2 (Xbox)</a></td><td>vitarchy</td><td>Xbox</td><td>v1.1</td><td>🟢 2026‑12‑28</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/Handsome-B/ffxii-vita">Final Fantasy XII</a></td><td>Handsome-B</td><td>PS2</td><td>v.1.0.4</td><td>🟢 2026‑12‑23</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/TheFeltedMan/world-pro-wrestling-d-vita">Fire Pro Wrestling D</a></td><td>TheFeltedMan</td><td>Dreamcast</td><td>v1.1.2</td><td>🟢 2026‑12‑28</td><td align="center">✍️</td></tr>
+<tr><td><a href="https://github.com/Sinitustempo/FMA3VITA">Fullmetal Alchemist 3</a></td><td>Sinitustempo</td><td>PS2</td><td></td><td>🟢 2026‑12‑27</td><td align="center"></td></tr>
 <tr><td><a name="console-g"></a><a href="https://github.com/ianfrombailey/emergenceday">Gears of War (Emergence Day)</a></td><td>ianfrombailey</td><td>Xbox 360</td><td>v0.1</td><td>🟢 2026‑12‑29</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/liambsulliva/ghost-trick-vita">Ghost Trick</a></td><td>liambsulliva</td><td>DS</td><td>v0.9.2</td><td>🟢 2026‑11‑29</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/Rinnegatamante/Ghostship">Ghostship</a></td><td>Rinnegatamante</td><td>N64</td><td>v.1.3</td><td>🟢 2026‑10‑09</td><td align="center"></td></tr>
@@ -1393,8 +1394,8 @@ Mostly older ones whose authors have no public repository. VitaDB and NeoVitaDB 
 
 ## Rules
 
-- The list links only to the pages of the authors. There are no game files here and no links to any.
-- You need your own copy of a game. Ports that hand out a commercial game are not listed.
+- The list links only to the pages of the authors. There are no game files here.
+- You need your own copy of a game. Ports that hand out a game that is still sold are not listed. A few ports of old games that nobody sells anymore bring their files along.
 - The ports are free downloads. If somebody sold you one, its author got nothing.
 
 ## Add or correct a port

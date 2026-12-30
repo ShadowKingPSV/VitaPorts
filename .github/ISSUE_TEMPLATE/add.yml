@@ -54,5 +54,5 @@ body:
     attributes:
       label: Rules
       options:
-        - label: The port does not contain or link to the files of a commercial game.
+        - label: The port does not contain or link to the files of a game that is still sold.
           required: true
