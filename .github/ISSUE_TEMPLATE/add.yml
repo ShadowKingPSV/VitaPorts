@@ -1,0 +1,58 @@
+name: Add a port
+description: A PS Vita game port that is not in the list
+title: "[ADD] "
+labels: ["add"]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      placeholder: "Mount & Blade: Warband"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the port
+      description: The page of its author, best the GitHub repository. No links to game files.
+      placeholder: https://github.com/name/repository
+    validations:
+      required: true
+  - type: dropdown
+    id: needs
+    attributes:
+      label: Which version of the game do the files come from?
+      multiple: true
+      options:
+        - Nothing needed, the game is free
+        - Android
+        - PC
+        - iOS
+        - A console or handheld (write which one below)
+        - Something else (write it below)
+    validations:
+      required: true
+  - type: dropdown
+    id: ai
+    attributes:
+      label: Was AI used?
+      description: Shown as information, not as a rating.
+      options:
+        - I do not know
+        - "No"
+        - AI helped
+        - Made with AI
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: The console, the exact version of the game, a second author...
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: The port does not contain or link to the files of a commercial game.
+          required: true

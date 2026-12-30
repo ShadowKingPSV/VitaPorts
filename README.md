@@ -907,8 +907,8 @@ The catalogue names no game files for them: free games, engines, and ports whose
 <tr><td><a href="https://github.com/ParallelProductions/super-dungeon-delve-vita">Super Dungeon Delta</a></td><td>ParallelProductio​ns</td><td></td><td>v1.0.1</td><td>⚪ 2023‑02‑07</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/MEGAgameBoy/Super-Mario-Boom-PS-Vita-Port">Super Mario BOOM</a></td><td>MEGAgameBoy</td><td></td><td>1.0</td><td>⚪ 2023‑04‑01</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/MEGAgameBoy/Super-Mario-UniMaker-PS-Vita-Port">Super Mario UniMaker</a></td><td>MEGAgameBoy</td><td></td><td>1.2.3.4</td><td>⚪ 2023‑02‑17</td><td align="center"></td></tr>
-<tr><td><a href="https://github.com/git-effl/supertux-vita">SuperTux</a></td><td>git-effl</td><td></td><td>v0.40</td><td>🟢 2026‑12‑19</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/DrDecki/supertux-vita">SuperTux</a></td><td>DrDecki</td><td></td><td>v1.0</td><td>🟢 2026‑10‑23</td><td align="center">🤖</td></tr>
+<tr><td><a href="https://github.com/git-effl/supertux-vita">SuperTux</a></td><td>git-effl</td><td></td><td>v0.40</td><td>🟢 2026‑12‑19</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/edgarlugo/stk-code">SuperTuxKart</a></td><td>edgarlugo</td><td></td><td>v1.02</td><td>🟢 2026‑11‑24</td><td align="center">✍️</td></tr>
 <tr><td><a name="free-t"></a><a href="https://github.com/LokiDSx/Tanks-2027">Tanks 2027</a></td><td>LokiDSx</td><td></td><td>v1.3</td><td>🟢 2026‑11‑13</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/koolaidxk1d/tworld-vita">Tile World</a></td><td>koolaidxk1d</td><td></td><td>1.0.0</td><td>⚪ 2023‑09‑20</td><td align="center"></td></tr>
@@ -1136,7 +1136,12 @@ Mostly older ones whose authors have no public repository. VitaDB and NeoVitaDB 
 - You need your own copy of a game. Ports that hand out a commercial game are not listed.
 - The ports are free downloads. If somebody sold you one, its author got nothing.
 
-**Something missing or wrong?** Open an issue with a link to the port. If you made a port and do not want it here, an issue is enough.
+## Add or correct a port
+
+- **New port:** [fill in this short form](https://github.com/ShadowKingPSV/VitaPorts/issues/new?template=add.yml). A link and what the player needs are enough.
+  You do not have to be its author. Ports in the NeoVitaDB catalogue come by themselves.
+- **New version:** nothing to do. Versions and dates are read from the releases on GitHub.
+- **Something is wrong, or you do not want your port here:** [use this form](https://github.com/ShadowKingPSV/VitaPorts/issues/new?template=fix.yml).
 
 ## Credits
 

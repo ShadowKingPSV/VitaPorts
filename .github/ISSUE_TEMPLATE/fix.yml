@@ -1,0 +1,26 @@
+name: Correct or remove an entry
+description: Something in the list is wrong, or you made the port and do not want it here
+title: "[FIX] "
+labels: ["fix"]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Name of the game in the list
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What is it about?
+      options:
+        - Something is wrong
+        - The link is dead
+        - I am the author, please remove it
+        - It hands out game files
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: What should it say?
