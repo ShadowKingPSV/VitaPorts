@@ -3,12 +3,12 @@
 <h1 align="center">VitaPorts</h1>
 
 <p align="center">
-Every game port for the PlayStation Vita: who made it, what you need, when it was updated.<br><b>961 ports</b> &nbsp;·&nbsp; updated 30 December 2026
+Every game port for the PlayStation Vita: who made it, what you need, when it was updated.<br><b>964 ports</b> &nbsp;·&nbsp; updated 30 December 2026
 </p>
 
 <table>
 <tr><td width="279" align="center"><a href="#new">✨ New ports</a><br>the last 15</td><td width="279" align="center"><a href="#updated">🔄 Latest updates</a><br>the last 15</td><td width="279" align="center"><a href="#android">📱 Android games</a><br>243</td></tr>
-<tr><td width="279" align="center"><a href="#pc">🖥️ PC games</a><br>211</td><td width="279" align="center"><a href="#console">🎮 Console, handheld and arcade games</a><br>104</td><td width="279" align="center"><a href="#ios">🍎 iOS games</a><br>45</td></tr>
+<tr><td width="279" align="center"><a href="#pc">🖥️ PC games</a><br>213</td><td width="279" align="center"><a href="#console">🎮 Console, handheld and arcade games</a><br>105</td><td width="279" align="center"><a href="#ios">🍎 iOS games</a><br>45</td></tr>
 <tr><td width="279" align="center"><a href="#own">📂 Games that need other files</a><br>31</td><td width="279" align="center"><a href="#free">🧩 Other ports</a><br>147</td><td width="279" align="center"><a href="#older">🗃️ Ports without a page</a><br>180</td></tr>
 </table>
 
@@ -347,6 +347,7 @@ You need the files of your own PC copy.
 <tr><td><a href="https://github.com/unclejahjah/ahhd-vita">Alien Hominid</a></td><td>unclejahjah</td><td>PC</td><td></td><td>🟢 2026‑11‑17</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/Rinnegatamante/Alisa-Vita">Alisa</a></td><td>Rinnegatamante</td><td>PC</td><td>v.1.2</td><td>🟡 2026‑01‑09</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/Rocroverss/ambidextro-psvita">Ambidextro</a></td><td>Rocroverss</td><td>PC</td><td>v1.0</td><td>🟢 2026‑10‑09</td><td align="center">🤖</td></tr>
+<tr><td><a href="https://github.com/Anezium/American-McGees-Alice-PSVita-Port">American McGee's Alice</a></td><td>Anezium</td><td>PC</td><td>v2.0.6</td><td>🟢 2026‑12‑21</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/FridiNaTor1/HPL2-handyman">Amnesia</a></td><td>FridiNaTor1</td><td>PC</td><td>1.5</td><td>🟡 2026‑09‑01</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/enriquesomolinos/Another-World-Vita">Another World</a></td><td>enriquesomolino​s</td><td>PC</td><td>v0.2.1</td><td>⚪ 2016‑09‑27</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/TheLostPantheon/ArxLibertatis">Arx Libertatis</a></td><td>TheLostPantheo​n</td><td>PC</td><td>v2.0</td><td>🟢 2026‑10‑25</td><td align="center"></td></tr>
@@ -515,6 +516,7 @@ You need the files of your own PC copy.
 <tr><td><a href="https://github.com/Esodland/SRB2Kart-PSVita-PSTV">SRB2Kart</a></td><td>Esodland</td><td>PC</td><td>v2.1</td><td>🟡 2026‑07‑14</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/crylessengine/vitaVoyagerSP">Star Trek: Voyager - Elite Force</a></td><td>crylessengine</td><td>PC</td><td>v1.1</td><td>🟢 2026‑11‑29</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/tezla55/swbf2-vita">Star Wars Battlefront II</a></td><td>tezla55</td><td>PC</td><td>1.0</td><td>🟢 2026‑12‑28</td><td align="center"></td></tr>
+<tr><td><a href="https://github.com/mctery/superchix76-vita">SuperChix '76</a></td><td>mctery</td><td>PC</td><td>v0.5</td><td>🟢 2026‑12‑28</td><td align="center"></td></tr>
 <tr><td><a name="pc-t"></a><a href="https://github.com/ZekLab/TMNT-2003-PSVita-Port">Teenage Mutant Ninja Turtles (2003)</a></td><td>ZekLab</td><td>PC</td><td>v0.5</td><td>🟢 2026‑11‑12</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/smart-pickle/TestDrive-Vita">Test Drive</a></td><td>smart-pickle</td><td>PC</td><td>v0.1</td><td>🟡 2026‑09‑20</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/smart-pickle/TestDriveII-Vita">Test Drive II</a></td><td>smart-pickle</td><td>PC</td><td>v0.2</td><td>🟢 2026‑09‑30</td><td align="center">🤖</td></tr>
@@ -574,6 +576,7 @@ Mostly decompilations. You need your own dump of the game.
 <tr><td><a href="https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita">Burnout 3: Takedown</a></td><td>gt5juanpiquer-star</td><td>Xbox</td><td>v0.9.5</td><td>🟢 2026‑12‑21</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/LAB0ULANGE/BurnoutLegends-Vita">Burnout Legends</a></td><td>LAB0ULANGE</td><td>PSP</td><td>v1.0.0</td><td>🟢 2026‑12‑07</td><td align="center"></td></tr>
 <tr><td><a name="console-c"></a><a href="https://github.com/HenryKun55/conker-vita">Conker's Bad Fur Day</a></td><td>HenryKun55</td><td>N64</td><td>v1.4.0</td><td>🟢 2026‑12‑15</td><td align="center"></td></tr>
+<tr><td><a href="https://github.com/greencalxtal/crashwoc-vita">Crash Bandicoot: The Wrath of Cortex</a></td><td>greencalxtal</td><td>GameCube</td><td></td><td>🟢 2026‑12‑08</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/robin994/PSVita-Releases">Crash Nitro Kart</a></td><td>robin994</td><td>PS2</td><td>v1.0.2</td><td>🟢 2026‑12‑22</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane">Crash Team Racing: High Octane</a></td><td>Rinnegatamante</td><td>PS1</td><td>v.1.5</td><td>🟢 2026‑10‑12</td><td align="center">🤖</td></tr>
 <tr><td><a name="console-d"></a><a href="https://github.com/arielxflores/DBZ-Infinite-World-Vita">DBZ Infinite World</a></td><td>arielxflores</td><td>PS2</td><td>v1.1</td><td>🟢 2026‑12‑05</td><td align="center">✍️</td></tr>
