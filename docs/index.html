@@ -110,13 +110,14 @@ A port is missing? <a href="https://github.com/ShadowKingPSV/VitaPorts/issues/ne
 <script>
 const $=s=>document.querySelector(s),el=(t,p={},...c)=>{const e=Object.assign(document.createElement(t),p);e.append(...c.filter(x=>x!=null));return e};
 const TINT=['#e0644a','#d9932f','#4f9a5b','#2f8fb8','#7a6cc4','#b85c93','#3c7f8f','#c2784d'],MONTH='January February March April May June July August September October November December'.split(' ');
+const kind=(p,g)=>p.genres.includes(g)||g==='Shooter'&&p.genres.includes('First-person shooter');
 let P=[],G=[],S={q:'',group:'',sort:'created',ai:'',genre:'',rating:'',table:false},shown=[],done=0,watch;
 const day=d=>d?+d.slice(8)+' '+MONTH[+d.slice(5,7)-1]+' '+d.slice(0,4):'',fresh=p=>p.created&&Date.now()-Date.parse(p.created)<30*864e5;
 function face(p){const f=el('span',{className:'face'});let h=0;for(const c of p.name)h=(h*31+c.charCodeAt(0))>>>0;f.style.background=TINT[h%TINT.length];
  const t=p.name.replace(/^the /i,'').split(/[\s:]+/).filter(w=>/[a-z0-9]/i.test(w)).slice(0,2).map(w=>w.replace(/[^\p{L}\p{N}]/gu,'')[0]||'').join('').toUpperCase();
  if(p.icon){const i=el('img',{src:p.icon,alt:'',loading:'lazy',decoding:'async'});i.onerror=()=>i.replaceWith(t);f.append(i)}else f.append(t);return f}
 function pick(){const w=S.q.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/\s+/).filter(Boolean);
- shown=P.filter(p=>(!S.group||p.group===S.group)&&(!S.genre||p.genres.includes(S.genre))&&(!S.rating||p.rating===S.rating)&&(!S.ai||(S.ai==='no'?p.ai!=='AI-made':p.ai===S.ai))&&w.every(x=>p.find.includes(x)));
+ shown=P.filter(p=>(!S.group||p.group===S.group)&&(!S.genre||kind(p,S.genre))&&(!S.rating||p.rating===S.rating)&&(!S.ai||(S.ai==='no'?p.ai!=='AI-made':p.ai===S.ai))&&w.every(x=>p.find.includes(x)));
  const k=S.sort;shown.sort(k==='name'?(a,b)=>a.key<b.key?-1:1:k==='stars'?(a,b)=>b.stars-a.stars:k==='year'?(a,b)=>(b.year||0)-(a.year||0):k==='old'?(a,b)=>(a.year||9999)-(b.year||9999):(a,b)=>(b[k]||b.date||'')<(a[k]||a.date||'')?-1:1);draw()}
 function draw(){const o=$('#out');o.replaceChildren();done=0;watch&&watch.disconnect();
  $('#view').textContent=S.table?'Show as bubbles':'Show as a table';
@@ -148,7 +149,7 @@ fetch('ports.json').then(r=>r.json()).then(d=>{G=d.groups;P=d.ports;for(const p 
  $('#lead').textContent=P.length.toLocaleString('en')+' game ports for the PlayStation Vita, with their authors, what you need to play them and their latest release.';$('#when').textContent='Updated on '+day(d.updated)+'. ';
  const n=$('#groups');for(const [k,t] of [['','All'],...G]){const c=k?P.filter(p=>p.group===k).length:P.length,b=el('button',{type:'button'},k?t.replace(/ games$/,'').replace('Console, handheld and arcade','Console and arcade').replace('Games that need other files','Other files'):t,el('span',{},c.toLocaleString('en')));b.setAttribute('aria-pressed',!k);
  b.onclick=()=>{S.group=k;[...n.children].forEach(x=>x.setAttribute('aria-pressed',x===b));pick()};n.append(b)}
- const count=(k,list)=>{for(const t of list){const c=P.filter(p=>k==='genre'?p.genres.includes(t):p.rating===t).length;if(c)$('#'+k).append(el('option',{value:t},t+' ('+c+')'))}};
+ const count=(k,list)=>{for(const t of list){const c=P.filter(p=>k==='genre'?kind(p,t):p.rating===t).length;if(c)$('#'+k).append(el('option',{value:t},({'First-person shooter':'First-person shooter / FPS','Shooter':'Shooter, all kinds'}[t]||t)+' ('+c+')'))}};
  count('genre',[...new Set(P.flatMap(p=>p.genres))].sort());count('rating',['Everyone','Everyone 10+','Teen','Mature 17+','Adults Only 18+']);
  const u=new URLSearchParams(location.search);if(u.get('q')){S.q=u.get('q');$('#q').value=S.q}if(u.get('view')==='table')S.table=true;pick();
  const h=decodeURIComponent(location.hash.slice(1)),p=h&&P.find(x=>x.id===h);p&&open(p,false)}).catch(()=>{$('#out').append(el('p',{id:'none'},'The list did not load. Reload the page, or read it on GitHub.'))});
