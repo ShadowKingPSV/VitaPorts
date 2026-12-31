@@ -3,12 +3,12 @@
 <p align="center"><a href="https://shadowkingpsv.github.io/VitaPorts/"><img src="docs/banner.png" alt="VitaPorts: every game port for the PlayStation Vita" width="838"></a></p>
 
 <p align="center">
-<b>1243 ports</b> &nbsp;·&nbsp; updated 31 December 2026 &nbsp;·&nbsp; <a href="https://shadowkingpsv.github.io/VitaPorts/"><b>open the website</b></a> to search, filter by genre, state or age rating and see pictures
+<b>1244 ports</b> &nbsp;·&nbsp; updated 31 December 2026 &nbsp;·&nbsp; <a href="https://shadowkingpsv.github.io/VitaPorts/"><b>open the website</b></a> to search, filter by genre, state or age rating and see pictures
 </p>
 
 <table>
 <tr><td width="279" align="center"><a href="#new">✨ New ports</a><br>the last 15</td><td width="279" align="center"><a href="#updated">🔄 Latest updates</a><br>the last 15</td><td width="279" align="center"><a href="#android">📱 Android games</a><br>302</td></tr>
-<tr><td width="279" align="center"><a href="#pc">🖥️ PC games</a><br>361</td><td width="279" align="center"><a href="#console">🎮 Console, handheld and arcade games</a><br>186</td><td width="279" align="center"><a href="#ios">🍎 iOS games</a><br>51</td></tr>
+<tr><td width="279" align="center"><a href="#pc">🖥️ PC games</a><br>362</td><td width="279" align="center"><a href="#console">🎮 Console, handheld and arcade games</a><br>186</td><td width="279" align="center"><a href="#ios">🍎 iOS games</a><br>51</td></tr>
 <tr><td width="279" align="center"><a href="#own">📂 Games that need other files</a><br>53</td><td width="279" align="center"><a href="#free">🧩 Other ports</a><br>284</td><td width="279" align="center"><a href="#older">🗃️ Ports without a page</a><br>6</td></tr>
 </table>
 
@@ -25,13 +25,12 @@ The newest repositories.
 
 <table>
 <tr><th width="53" align="left"></th><th width="238" align="left">Game</th><th width="143" align="left">By</th><th width="117" align="left">You need</th><th width="95" align="left">Version</th><th width="139" align="left">Updated</th><th width="53">AI</th></tr>
-<tr><td><img src="https://raw.githubusercontent.com/mhieronymus/bof3-vita/HEAD/vita/sce_sys/icon0.png" width="26" height="26" alt=""></td><td><a href="https://github.com/mhieronymus/bof3-vita">Breath of Fire III</a></td><td>mhieronymus</td><td>PS1, PSP, PC</td><td></td><td>🟢 2026‑12‑30</td><td align="center">🤖</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/mhieronymus/bof3-vita/HEAD/vita/sce_sys/icon0.png" width="26" height="26" alt=""></td><td><a href="https://github.com/mhieronymus/bof3-vita">Breath of Fire III</a></td><td>mhieronymus</td><td>PS1, PSP, PC</td><td></td><td>🟢 2026‑12‑31</td><td align="center">🤖</td></tr>
 <tr><td><img src="https://drdecki.github.io/VitaHomebrewDB/icons/0fa1aa80e9123b84ee7e75990afaa2f9e61802df3694ffdaffb791ad4db84dab.png" width="26" height="26" alt=""></td><td><a href="https://github.com/shyuy/cartoonwars-gunner-vita">Cartoon Wars: Gunner</a></td><td>shyuy</td><td>Android</td><td>v1.0.0</td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/jrefill/gnosia-vita/HEAD/port/livearea/icon0.png" width="26" height="26" alt=""></td><td><a href="https://github.com/jrefill/gnosia-vita">GNOSIA</a></td><td>jrefill</td><td>PC</td><td>v0.1.0</td><td>🟢 2026‑12‑30</td><td align="center">🤖</td></tr>
 <tr><td><img src="https://drdecki.github.io/VitaHomebrewDB/icons/d9ee4c7391dac3139e688e58a214fcc6c3261c46f2a61fc21efb9ee00b139a85.png" width="26" height="26" alt=""></td><td><a href="https://github.com/MDashK/Sega-Rally-2-PC-Recomp">Sega Rally 2 PC</a></td><td>MDashK</td><td>PC</td><td>v1.0</td><td>🟢 2026‑12‑30</td><td align="center">🤖</td></tr>
-<tr><td><img src="https://drdecki.github.io/VitaHomebrewDB/icons/823943a510a619af628d971956a231662bbf7e5c0b1fc8feddf78f594267de9e.png" width="26" height="26" alt=""></td><td><a href="https://github.com/DrDecki/acnl-vita">Animal Crossing: New Leaf</a></td><td>DrDecki</td><td>3DS</td><td>1.0</td><td>🟢 2026‑12‑29</td><td align="center">✍️</td></tr>
-<tr><td><img src="https://drdecki.github.io/VitaHomebrewDB/icons/4717cf2a5101190a873f609b582fbbeddafecaa0475eb0c2da0ac646f6bbf643.png" width="26" height="26" alt=""></td><td><a href="https://github.com/martir5913/metroid-fs-vita">Metroid Fusion Recomp</a></td><td>martir5913</td><td>GBA</td><td>v1.0.0</td><td>🟢 2026‑12‑29</td><td align="center">✍️</td></tr>
+<tr><td><img src="https://drdecki.github.io/VitaHomebrewDB/icons/823943a510a619af628d971956a231662bbf7e5c0b1fc8feddf78f594267de9e.png" width="26" height="26" alt=""></td><td><a href="https://github.com/DrDecki/acnl-vita">Animal Crossing: New Leaf</a></td><td>DrDecki</td><td>3DS</td><td>1.0.1</td><td>🟢 2026‑12‑31</td><td align="center">✍️</td></tr>
 <tr><td><img src="https://drdecki.github.io/VitaHomebrewDB/icons/3be726060d9b528d7a00c871d78414c78453da8299985b572f62f89d1de851b7.png" width="26" height="26" alt=""></td><td><a href="https://github.com/Anezium/MirrorsEdge-PSVita">Mirror's Edge</a></td><td>Anezium</td><td>PC</td><td>v0.0.5</td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
-<tr><td><img src="https://drdecki.github.io/VitaHomebrewDB/icons/489d9b2273bef92306694069460295e2320b81e2097aa119c1d5d82828ebf63b.png" width="26" height="26" alt=""></td><td><a href="https://github.com/vitarchy/nba-street-v2-xbox-vita">NBA Street Vol. 2</a></td><td>vitarchy</td><td>Xbox</td><td>v1.0</td><td>🟢 2026‑12‑29</td><td align="center"></td></tr>
 <tr><td><img src="https://drdecki.github.io/VitaHomebrewDB/icons/e2b0887f3e49722661d957b9d148aae4a90e97970a5ec9dcb53e5fe46f9b0e65.png" width="26" height="26" alt=""></td><td><a href="https://github.com/soymarc351-wq/Project-Zomboid-Vita">Project Zomboid</a></td><td>soymarc351-wq</td><td>PC</td><td>Alpha 1</td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
 <tr><td><img src="https://github.com/CoolPain6315.png?size=52" width="26" height="26" alt=""></td><td><a href="https://github.com/CoolPain6315/SA2B-Vita">Sonic Adventure 2: Battle</a></td><td>CoolPain6315</td><td>PC</td><td>v1.0.1</td><td>🟢 2026‑12‑29</td><td align="center">✍️</td></tr>
 <tr><td><img src="https://github.com/robin994.png?size=52" width="26" height="26" alt=""></td><td><a href="https://github.com/robin994/zatchbell-vita-recomp">Zatch Bell! Mamodo Fury</a></td><td>robin994</td><td>PS2</td><td>v1.0.0</td><td>🟢 2026‑12‑30</td><td align="center">✍️</td></tr>
@@ -40,6 +39,7 @@ The newest repositories.
 <tr><td><img src="https://drdecki.github.io/VitaHomebrewDB/icons/f411c9a01649da35a531b46ccd70cd52ccdcffd9c0380ceb00d7e3baa738bd7e.png" width="26" height="26" alt=""></td><td><a href="https://github.com/kygol304/broforce-vita">Broforce</a></td><td>kygol304</td><td>PC</td><td>v1.0</td><td>🟢 2026‑12‑28</td><td align="center"></td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/robin994/NeoVitaDB-Catalog/main/icons_vita/2502-cubedash.png" width="26" height="26" alt=""></td><td><a href="https://github.com/DarthZephyrus/Cube-Dash-VITA">CubeDash</a></td><td>DarthZephyrus</td><td></td><td>v1.2</td><td>🟢 2026‑12‑28</td><td align="center">🤖</td></tr>
 <tr><td><img src="https://drdecki.github.io/VitaHomebrewDB/icons/1b973fb8f16c2a125a33ae6fcf0ef0a91b1e58f8c96b28fdd53ab3491d14861f.png" width="26" height="26" alt=""></td><td><a href="https://github.com/MDashK/Daytona-USA-PC-Recomp">Daytona USA PC</a></td><td>MDashK</td><td>PC</td><td>v1.0</td><td>🟢 2026‑12‑28</td><td align="center">🤖</td></tr>
+<tr><td><img src="https://drdecki.github.io/VitaHomebrewDB/icons/1c3ac2992c5eeab55991d234422f31464538fa5bed37eb7d28fe85e4c3067e6a.png" width="26" height="26" alt=""></td><td><a href="https://github.com/Botarguirix/FadingAfternoonVita">Fading Afternoon</a></td><td>Botarguirix</td><td>PC</td><td>v.0.6</td><td>🟢 2026‑12‑28</td><td align="center"></td></tr>
 <tr><td colspan="7" align="right"><a href="#top">back to top</a></td></tr>
 </table>
 
@@ -51,7 +51,7 @@ The latest releases of ports that are not new.
 
 <table>
 <tr><th width="53" align="left"></th><th width="238" align="left">Game</th><th width="143" align="left">By</th><th width="117" align="left">You need</th><th width="95" align="left">Version</th><th width="139" align="left">Updated</th><th width="53">AI</th></tr>
-<tr><td><img src="https://raw.githubusercontent.com/robin994/NeoVitaDB-Catalog/main/icons_vita/2605-lagi.png" width="26" height="26" alt=""></td><td><a href="https://github.com/noradninja/Lagi">Lagi</a></td><td>noradninja</td><td>Saturn</td><td></td><td>🟢 2026‑12‑30</td><td align="center">✍️</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/robin994/NeoVitaDB-Catalog/main/icons_vita/2605-lagi.png" width="26" height="26" alt=""></td><td><a href="https://github.com/noradninja/Lagi">Lagi</a></td><td>noradninja</td><td>Saturn</td><td></td><td>🟢 2026‑12‑31</td><td align="center">✍️</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/robin994/NeoVitaDB-Catalog/main/icons_vita/2204-the-x-files-vita.png" width="26" height="26" alt=""></td><td><a href="https://github.com/xesf/the-x-files-game">The X-Files</a></td><td>xesf</td><td>PC</td><td>v0.5.4</td><td>🟢 2026‑12‑30</td><td align="center">🤖</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/robin994/NeoVitaDB-Catalog/main/icons_vita/1883-xash3d-fwgs.png" width="26" height="26" alt=""></td><td><a href="https://github.com/FWGS/xash3d-fwgs">Xash3D-FWGS</a></td><td>FWGS</td><td>PC</td><td></td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/robin994/NeoVitaDB-Catalog/main/icons_vita/1452-isle.png" width="26" height="26" alt=""></td><td><a href="https://github.com/isledecomp/isle-portable">LEGO Island</a></td><td>isledecomp</td><td>see page</td><td></td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
@@ -509,6 +509,7 @@ You need the files of your own PC copy.
 <tr><td><a href="https://github.com/Northfear/gemrb-vita">GemRB</a></td><td>Northfear</td><td>PC</td><td>v0.8.8</td><td>⚪ 2021‑09‑01</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/AGTS10k/Gish-vita-revibed">Gish Vita: ReVibed</a></td><td>AGTS10k</td><td>PC</td><td>v2.3</td><td>🟢 2026‑12‑27</td><td align="center">🧑</td></tr>
 <tr><td><a href="https://github.com/arielxflores/gitsfa-vita">GITS: SAC First Assault</a></td><td>arielxflores</td><td>PC</td><td>v1.2</td><td>🟢 2026‑12‑10</td><td align="center">🤖</td></tr>
+<tr><td><a href="https://github.com/jrefill/gnosia-vita">GNOSIA</a></td><td>jrefill</td><td>PC</td><td>v0.1.0</td><td>🟢 2026‑12‑30</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/WolffsRoom/GoldenIdol-PSVita">GoldenIdol</a></td><td>WolffsRoom</td><td>PC</td><td>v0.8.7</td><td>🟡 2026‑06‑25</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/PatnosDD/Golfing-Over-It-with-Alva-Majo-PS-VITA">Golfing Over It with Alva Majo</a></td><td>PatnosDD</td><td>PC</td><td></td><td>⚪ 2024‑01‑26</td><td align="center"></td></tr>
 <tr><td><a href="https://www.rinnegatamante.eu/vitadb/#/info/1147">Gone Home</a></td><td>Soup'um</td><td>PC</td><td>v.1.0.1</td><td>⚪ 2023‑10‑08</td><td align="center"></td></tr>
@@ -577,7 +578,7 @@ You need the files of your own PC copy.
 <tr><td><a href="https://github.com/Buyukcaglar/nfspu">Need for Speed: Porsche Unleashed</a></td><td>Buyukcaglar</td><td>PC</td><td>v1.0.3</td><td>🟢 2026‑12‑25</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/Buyukcaglar/NFSSE">The Need for Speed: Special Edition</a></td><td>Buyukcaglar</td><td>PC</td><td>v1.6.6</td><td>🟢 2026‑12‑15</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/elpepi21/NVForever-NewVitas">New Vitas</a></td><td>elpepi21</td><td>PC</td><td></td><td>🟢 2026‑12‑12</td><td align="center">🤖</td></tr>
-<tr><td><a href="https://github.com/Swisha33/NFSCVita">NFS Carbon</a></td><td>Swisha33</td><td>PC</td><td></td><td>🟢 2026‑12‑28</td><td align="center">🤖</td></tr>
+<tr><td><a href="https://github.com/Swisha33/NFSCVita">NFS Carbon</a></td><td>Swisha33</td><td>PC</td><td></td><td>🟢 2026‑12‑31</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/veitorman/nfs2se-vita">NFS II SE</a></td><td>veitorman</td><td>PC</td><td>v1.0.0</td><td>🟡 2026‑09‑22</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/danos-x5/NFSUG2_VITA">NFS Underground 2 (danos-x5)</a></td><td>danos-x5</td><td>PC</td><td>v0.9.11</td><td>🟢 2026‑12‑24</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/elmnt22/vita-nfsu2">NFS Underground 2 (elmnt22)</a></td><td>elmnt22</td><td>PC</td><td></td><td>🟢 2026‑12‑20</td><td align="center">✍️</td></tr>
@@ -746,7 +747,7 @@ You need the files of your own PC copy.
 <tr><td><a href="https://www.rinnegatamante.eu/vitadb/#/info/1216">Will You Snail</a></td><td>avonder</td><td>PC</td><td>v.1.0</td><td>⚪ 2024‑06‑11</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/Rinnegatamante/wipeout-rewrite">Wipeout Rewrite</a></td><td>Rinnegatamante</td><td>PC, PS1</td><td>v.1.3</td><td>🟡 2026‑01‑06</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/jrefill/woh-vita">WORLD OF HORROR</a></td><td>jrefill</td><td>PC</td><td>v1.0</td><td>🟢 2026‑12‑27</td><td align="center">🤖</td></tr>
-<tr><td><a href="https://github.com/drugpilled/VitaWoW">World of Warcraft (VitaWow)</a></td><td>drugpilled</td><td>PC</td><td></td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
+<tr><td><a href="https://github.com/drugpilled/VitaWoW">World of Warcraft (VitaWow)</a></td><td>drugpilled</td><td>PC</td><td></td><td>🟢 2026‑12‑31</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/zenaror/minhocas-armagedom">Worms Armageddon</a></td><td>zenaror</td><td>PC</td><td>v0.0.1.1</td><td>🟢 2026‑12‑17</td><td align="center">✍️</td></tr>
 <tr><td><a name="pc-x"></a><a href="https://github.com/xesf/the-x-files-game">The X-Files</a></td><td>xesf</td><td>PC</td><td>v0.5.4</td><td>🟢 2026‑12‑30</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/FWGS/xash3d-fwgs">Xash3D-FWGS</a></td><td>FWGS</td><td>PC</td><td></td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
@@ -773,13 +774,13 @@ Mostly decompilations. You need your own dump of the game.
 <tr><td><a href="https://github.com/CBOC-Vita-Lab/nhl3on3-vita">3 on 3 NHL Arcade</a></td><td>CBOC-Vita-Lab</td><td>Xbox 360</td><td>v1.0</td><td>🟢 2026‑12‑28</td><td align="center"></td></tr>
 <tr><td><a name="console-a"></a><a href="https://github.com/omgparkingspace/AvP-Extinction-Vita">Aliens versus Predator: Extinction</a></td><td>omgparkingspac​e</td><td>Xbox</td><td>v1.0</td><td>🟢 2026‑12‑09</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/Brendonm17/ACGC-Vita-Port">Animal Crossing</a></td><td>Brendonm17</td><td>GameCube</td><td>v0.5.0</td><td>🟡 2026‑09‑28</td><td align="center">✍️</td></tr>
-<tr><td><a href="https://github.com/DrDecki/acnl-vita">Animal Crossing: New Leaf</a></td><td>DrDecki</td><td>3DS</td><td>1.0</td><td>🟢 2026‑12‑29</td><td align="center">✍️</td></tr>
+<tr><td><a href="https://github.com/DrDecki/acnl-vita">Animal Crossing: New Leaf</a></td><td>DrDecki</td><td>3DS</td><td>1.0.1</td><td>🟢 2026‑12‑31</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/ayarmz/acww-Vita">Animal Crossing: Wild World</a></td><td>ayarmz</td><td>DS</td><td>v0.91</td><td>🟢 2026‑12‑28</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/sabaudaniel/Area51-vita">Area 51</a></td><td>sabaudaniel</td><td>Xbox</td><td>v1.3</td><td>🟢 2026‑12‑27</td><td align="center">✍️</td></tr>
 <tr><td><a name="console-b"></a><a href="https://github.com/robin994/battleship-vita">BattleShip</a></td><td>robin994</td><td>N64</td><td>1.4</td><td>🟡 2026‑08‑31</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port">Bejeweled 3</a></td><td>creeperhat4-del</td><td>Xbox 360, Xbox</td><td>v1.2.1</td><td>🟢 2026‑12‑28</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/HenryKun55/black-vita">BLACK</a></td><td>HenryKun55</td><td>Xbox</td><td>v0.9.0</td><td>🟢 2026‑12‑10</td><td align="center"></td></tr>
-<tr><td><a href="https://github.com/mhieronymus/bof3-vita">Breath of Fire III</a></td><td>mhieronymus</td><td>PS1, PSP, PC</td><td></td><td>🟢 2026‑12‑30</td><td align="center">🤖</td></tr>
+<tr><td><a href="https://github.com/mhieronymus/bof3-vita">Breath of Fire III</a></td><td>mhieronymus</td><td>PS1, PSP, PC</td><td></td><td>🟢 2026‑12‑31</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/mhieronymus/bof4-vita">Breath of Fire IV</a></td><td>mhieronymus</td><td>PS1</td><td></td><td>🟢 2026‑12‑30</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita">Burnout 3: Takedown</a></td><td>gt5juanpiquer-star</td><td>Xbox</td><td>v0.9.5</td><td>🟢 2026‑12‑21</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/Callum-Bell/Burnout3-Native-Vita">Burnout 3: Takedown (PS2)</a></td><td>Callum-Bell</td><td>PS2</td><td>v1.0.0</td><td>🟢 2026‑12‑23</td><td align="center"></td></tr>
@@ -841,7 +842,7 @@ Mostly decompilations. You need your own dump of the game.
 <tr><td><a href="https://github.com/huckleberrypie/KitMysteryChallengeDemystified">Kit Mystery Challenge: Demystified</a></td><td>huckleberrypie</td><td>DS</td><td>v0.4.0</td><td>🟢 2026‑12‑28</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/seba371375/kof95sr">kof95sr</a></td><td>seba371375</td><td>Arcade</td><td>v1.0.0</td><td>🟢 2026‑10‑30</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/CursedTolonos/kururin-vita">Kuru Kuru Kururin</a></td><td>CursedTolonos</td><td>GBA</td><td>v1.15</td><td>🟢 2026‑12‑27</td><td align="center">✍️</td></tr>
-<tr><td><a name="console-l"></a><a href="https://github.com/noradninja/Lagi">Lagi</a></td><td>noradninja</td><td>Saturn</td><td></td><td>🟢 2026‑12‑30</td><td align="center">✍️</td></tr>
+<tr><td><a name="console-l"></a><a href="https://github.com/noradninja/Lagi">Lagi</a></td><td>noradninja</td><td>Saturn</td><td></td><td>🟢 2026‑12‑31</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://www.rinnegatamante.eu/vitadb/#/info/1141">The Legend of Edgar</a></td><td>Riviera71</td><td>SNES</td><td>v.1.34</td><td>⚪ 2023‑09‑22</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/Rinnegatamante/Lighthouse">Lighthouse</a></td><td>Rinnegatamante</td><td>N64</td><td>v.1.0.1</td><td>🟡 2026‑08‑31</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/maxxieheart/rotk-vita-aeterna">The Lord of the Rings: The Return of the King</a></td><td>maxxieheart</td><td>Xbox</td><td>v1.0</td><td>🟢 2026‑12‑24</td><td align="center"></td></tr>
@@ -891,7 +892,7 @@ Mostly decompilations. You need your own dump of the game.
 <tr><td><a href="https://github.com/Rinnegatamante/regaiden-recomp">RE: Gaiden Recomp</a></td><td>Rinnegatamante</td><td>GBC</td><td>v.1.0</td><td>🟡 2026‑09‑16</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/Rinnegatamante/recvx_vita">RECVX</a></td><td>Rinnegatamante</td><td>PS2</td><td>v.1.5.1</td><td>🟢 2026‑12‑11</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/OsirizX/REDRIVER2">REDRIVER2</a></td><td>OsirizX</td><td>PS1</td><td>v.1.0</td><td>⚪ 2023‑09‑22</td><td align="center"></td></tr>
-<tr><td><a href="https://capitanbarbacoa.itch.io/re1r">Resident Evil (REDEC)</a></td><td>capitanbarbacoa</td><td>GameCube</td><td>v0.9.6</td><td>🟢 2026‑12‑30</td><td align="center">✍️</td></tr>
+<tr><td><a href="https://capitanbarbacoa.itch.io/re1r">Resident Evil (REDEC)</a></td><td>capitanbarbacoa</td><td>GameCube</td><td></td><td></td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/kanikama0601/RidgeRacerV-Revival">Ridge Racer V Revival</a></td><td>kanikama0601</td><td>PS2</td><td>v1.00</td><td>🟢 2026‑12‑23</td><td align="center"></td></tr>
 <tr><td><a name="console-s"></a><a href="https://github.com/MDashK/Rush2049-Vita-X360">San Francisco RUSH 2049</a></td><td>MDashK</td><td>N64</td><td>v1.0</td><td>🟢 2026‑12‑28</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/edenas/SC64VITA">SC64VITA</a></td><td>edenas</td><td>N64</td><td>v1.0</td><td>🟢 2026‑11‑04</td><td align="center">✍️</td></tr>
@@ -905,7 +906,7 @@ Mostly decompilations. You need your own dump of the game.
 <tr><td><a href="https://github.com/irolup/skate-3-vita">Skate 3</a></td><td>irolup</td><td>Xbox 360, Xbox</td><td>v1.0.1</td><td>🟢 2026‑12‑25</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/zm2283145/melee-Vita">Smash Melee</a></td><td>zm2283145</td><td>GameCube</td><td>v0.8.16</td><td>🟢 2026‑10‑09</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/MDashK/Sonic-Advance-2-Redux">Sonic Advance 2 Redux</a></td><td>MDashK</td><td>GBA</td><td>v1.1.0</td><td>🟢 2026‑12‑28</td><td align="center">🤖</td></tr>
-<tr><td><a href="https://github.com/SaNch0sE/sonic-adventure">Sonic Adventure</a></td><td>SaNch0sE</td><td>Dreamcast</td><td>v1.0.0</td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
+<tr><td><a href="https://github.com/SaNch0sE/sonic-adventure">Sonic Adventure</a></td><td>SaNch0sE</td><td>Dreamcast</td><td>v1.1.0</td><td>🟢 2026‑12‑31</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/CydVilla/South-Park-Rally-Bigger-Longer-Faster">South Park Rally: Bigger, Longer &amp; Faster</a></td><td>CydVilla</td><td>Dreamcast</td><td>v1.2.0</td><td>🟢 2026‑12‑29</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/Rinnegatamante/SpaghettiKart">Spaghetti Kart</a></td><td>Rinnegatamante</td><td>N64</td><td>v.1.1</td><td>🟡 2026‑05‑07</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/Tobic-99/splashdown">Splashdown</a></td><td>Tobic-99</td><td>PS2</td><td>v1</td><td>🟢 2026‑12‑27</td><td align="center"></td></tr>
@@ -937,7 +938,7 @@ Mostly decompilations. You need your own dump of the game.
 <tr><td><a href="https://github.com/T64NCollection/TNTV">TNTV - The New Tetris</a></td><td>T64NCollection</td><td>N64</td><td>v1.05</td><td>🟢 2026‑11‑15</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/DarthSully/Tony-Hawk-Slop-Skater">Tony Hawk Slop Skater</a></td><td>DarthSully</td><td>PS1</td><td>v0.30</td><td>🟢 2026‑11‑03</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/maxxieheart/towers-rebuilt-vita">The Towers Rebuilt</a></td><td>maxxieheart</td><td>PS2, Xbox</td><td>v2.0</td><td>🟢 2026‑12‑23</td><td align="center"></td></tr>
-<tr><td><a href="https://capitanbarbacoa.itch.io/duskgxm">Twilight Princess (Dusklight PSVita)</a></td><td>capitanbarbacoa</td><td>GameCube</td><td>v1.1.6</td><td>🟢 2026‑12‑13</td><td align="center">✍️</td></tr>
+<tr><td><a href="https://capitanbarbacoa.itch.io/duskgxm">Twilight Princess (Dusklight PSVita)</a></td><td>capitanbarbacoa</td><td>GameCube</td><td></td><td></td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/Yannis100/tp-vita">Twilight Princess (Dusklight)</a></td><td>Yannis100</td><td>GameCube</td><td>v.0.1</td><td>🟢 2026‑12‑27</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/menaman123/TwinsanityEvolved">TwinsanityEvolved</a></td><td>menaman123</td><td>PS2</td><td>v0.9.3</td><td>🟢 2026‑11‑05</td><td align="center">🤖</td></tr>
 <tr><td><a href="https://github.com/federicopellegrino994/lotr-two-towers-vita">The Two Towers</a></td><td>federicopellegrin​o994</td><td>Xbox</td><td>v0.4</td><td>🟢 2026‑12‑01</td><td align="center">✍️</td></tr>
@@ -946,7 +947,7 @@ Mostly decompilations. You need your own dump of the game.
 <tr><td><a href="https://github.com/RetroValou/Sega-Model2-recomp-PSVita">Virtua Cop 2</a></td><td>RetroValou</td><td>Arcade</td><td>v.1.0</td><td>🟢 2026‑11‑01</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/RetroValou/Sega-Model2-recomp-PSVita">Virtua Fighter 2</a></td><td>RetroValou</td><td>Arcade</td><td>v.1.0</td><td>🟢 2026‑11‑01</td><td align="center"></td></tr>
 <tr><td><a name="console-w"></a><a href="https://github.com/Grzybojad/wiiero-vita">Wiiero</a></td><td>Grzybojad</td><td>Wii</td><td>1.2</td><td>⚪ 2019‑01‑12</td><td align="center"></td></tr>
-<tr><td><a href="https://capitanbarbacoa.itch.io/ww">The Wind Waker</a></td><td>capitanbarbacoa</td><td>GameCube</td><td>v1.0.1</td><td>🟢 2026‑12‑18</td><td align="center">✍️</td></tr>
+<tr><td><a href="https://capitanbarbacoa.itch.io/ww">The Wind Waker</a></td><td>capitanbarbacoa</td><td>GameCube</td><td></td><td></td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/LokiDSx/WorldofIllusionStarringMickeyMouseandDonaldDuck-PS-Vita">World ofI llusion Starring Mickey Mouseand Donald Du.ck</a></td><td>LokiDSx</td><td>Mega Drive</td><td>v1.0</td><td>🟢 2026‑11‑13</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/Rinnegatamante/worms-3d-vita">Worms 3D</a></td><td>Rinnegatamante</td><td>PS2</td><td>v.1.1</td><td>🟢 2026‑12‑26</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/Rinnegatamante/worms-forts-under-siege-vita">Worms Forts: Under Siege</a></td><td>Rinnegatamante</td><td>PS2</td><td>v.1.1</td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
