@@ -33,6 +33,7 @@ nav button[aria-pressed=true]{background:var(--foam);color:var(--ink)}
 .tools label{display:flex;align-items:center;gap:8px}
 .tools select{border:0;border-radius:10px;background:#ffffff1f;padding:6px 10px;color:#fff}
 .tools option{color:var(--ink);background:#fff}
+#found{margin:12px auto 0;text-align:center;color:var(--foam);font-size:15px}.day{white-space:nowrap}#found button{border:0;background:none;color:#fff;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 0;margin-left:10px}
 .tools button{border:0;background:none;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 0}
 main{max-width:1120px;margin:0 auto;padding:30px 12px 60px}
 .row{display:flex;justify-content:center;align-items:flex-start}
@@ -80,7 +81,7 @@ dt{color:var(--soft);font-size:14px}dd{margin:0;font-weight:800}
 .go a.video{color:#0a5a78;font-weight:500;text-underline-offset:3px;padding:8px 0}
 footer{max-width:760px;margin:0 auto;padding:0 20px 50px;color:var(--foam);font-size:14px;text-align:center}
 @media(max-width:640px){header{padding-top:20px}.tools{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;text-align:left}.tools label{flex-direction:column;align-items:stretch;gap:3px;min-width:0}.tools select{width:100%;height:42px;font-size:16px}.tools button{align-self:end;height:42px}
- main{padding-top:16px}.face{width:78px;height:78px}td:nth-child(3),th:nth-child(3),td:nth-child(5),th:nth-child(5),td:nth-child(7),th:nth-child(7){display:none}
+ main{padding-top:16px}.face{width:78px;height:78px}td:nth-child(3),th:nth-child(3),td:nth-child(6),th:nth-child(6),td:nth-child(8),th:nth-child(8),table:not(.bysize) :is(td,th):nth-child(5),.bysize :is(td,th):nth-child(7){display:none}
  .head{padding:18px 78px 14px 16px}.head h2{font-size:20px}.gate{margin:0 16px}dl,.text{margin-left:16px;margin-right:16px}.go{padding:20px 16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -95,20 +96,21 @@ footer{max-width:760px;margin:0 auto;padding:0 20px 50px;color:var(--foam);font-
 <input id="q" type="search" placeholder="Which game are you looking for?" aria-label="Search a game or an author" autocomplete="off">
 <nav id="groups" aria-label="Where the game comes from"></nav>
 <div class="tools">
-<label>Order <select id="sort"><option value="created">Newest ports</option><option value="date">Latest release</option><option value="stars">Most stars on GitHub</option><option value="year">Newest original games</option><option value="old">Oldest original games</option><option value="name">A to Z</option></select></label>
-<label>Genre <select id="genre"><option value="">All genres</option></select></label>
+<label>Order <select id="sort"><option value="created">Newest ports</option><option value="date">Latest release</option><option value="stars">Most stars on GitHub</option><option value="year">Newest original games</option><option value="old">Oldest original games</option><option value="name">A to Z</option><option value="mb">Smallest first</option></select></label>
+<label>Genre <select id="genre"><option value="">All</option></select></label>
 <label>State <select id="state"><option value="">Any</option></select></label>
 <label>Age rating <select id="rating"><option value="">Any</option></select></label>
-<label>AI <select id="ai"><option value="">All ports</option><option value="Human-made">Human-made only</option><option value="no">Without AI-made ports</option></select></label>
+<label>AI <select id="ai"><option value="">All</option><option value="Human-made">Human-made only</option><option value="no">Without AI-made ports</option></select></label>
 <button id="view" type="button">Show as a table</button>
 </div>
+<p id="found" role="status" hidden></p>
 </header>
-<main id="out" aria-live="polite"></main>
+<main id="out"></main>
 <footer>
 <p><span id="when"></span>There are no game files here, only links to the pages of the ports. You need your own copy of a game.<br>
 A port is missing? <a href="https://github.com/ShadowKingPSV/VitaPorts/issues/new?template=add.yml">Add it</a>. Something is wrong? <a href="https://github.com/ShadowKingPSV/VitaPorts/issues/new?template=fix.yml">Tell us</a>.</p>
 <p>To keep this page like an app on your phone: Share, then Add to Home Screen on an iPhone, or Install app in the menu of the browser on Android.</p>
-<p>The ports, their icons and pictures are the work of their authors. Data: <a href="https://github.com/robin994/NeoVitaDB-Catalog">NeoVitaDB catalogue</a>, <a href="https://www.rinnegatamante.eu/vitadb/#/ports">VitaDB</a>, which has its own list of ports, <a href="https://github.com/DrDecki/VitaHomebrewDB">VitaHomebrewDB</a> by DrDecki, GitHub, <a href="https://www.wikidata.org/">Wikidata</a> for the age ratings and many genres. An age rating is the one of the original game, where it is known. The state of a port is what its author says, not a test of ours. This page has nothing to do with Sony or the publishers of the games.</p>
+<p>The ports, their icons and pictures are the work of their authors. Data: <a href="https://github.com/robin994/NeoVitaDB-Catalog">NeoVitaDB catalogue</a>, <a href="https://www.rinnegatamante.eu/vitadb/#/ports">VitaDB</a>, which has its own list of ports, <a href="https://github.com/DrDecki/VitaHomebrewDB">VitaHomebrewDB</a> by DrDecki, GitHub, <a href="https://www.wikidata.org/">Wikidata</a> for the age ratings and many genres. An age rating is the one of the original game, where it is known. The state of a port is what its author says, not a test of ours. The space needed comes from the page of the port or from the PC version on Steam, so take it as an estimate. This page has nothing to do with Sony or the publishers of the games.</p>
 </footer>
 <dialog id="area" aria-labelledby="title"><button id="peel" type="button" aria-label="Close"><span aria-hidden="true">✕</span></button><div id="body"></div></dialog>
 <script>
@@ -119,23 +121,30 @@ const need=p=>p.needs?(p.needs==='see page'?'See the page of the port':p.needs+'
 const video=(name,more,text)=>el('a',{className:'video',href:'https://www.youtube.com/results?search_query='+encodeURIComponent(name+more),target:'_blank',rel:'noopener'},text);
 const kind=(p,g)=>p.genres.includes(g)||g==='Shooter'&&p.genres.includes('First-person shooter');
 let P=[],G=[],S={q:'',group:'',sort:'created',ai:'',genre:'',rating:'',state:'',table:false},shown=[],done=0,watch;
-const day=d=>d?+d.slice(8)+' '+MONTH[+d.slice(5,7)-1]+' '+d.slice(0,4):'',fresh=p=>p.created&&Date.now()-Date.parse(p.created)<30*864e5;
+const day=(d,n)=>d?+d.slice(8)+' '+MONTH[+d.slice(5,7)-1].slice(0,n)+' '+d.slice(0,4):'',fresh=p=>p.created&&Date.now()-Date.parse(p.created)<30*864e5;
 function face(p){const f=el('span',{className:'face'});let h=0;for(const c of p.name)h=(h*31+c.charCodeAt(0))>>>0;f.style.background=TINT[h%TINT.length];
  const t=p.name.replace(/^the /i,'').split(/[\s:]+/).filter(w=>/[a-z0-9]/i.test(w)).slice(0,2).map(w=>w.replace(/[^\p{L}\p{N}]/gu,'')[0]||'').join('').toUpperCase();
  if(p.icon){const i=el('img',{src:p.icon,alt:'',loading:'lazy',decoding:'async'});i.onerror=()=>i.replaceWith(t);f.append(i)}else f.append(t);return f}
+const NAMES={'First-person shooter':'First-person shooter / FPS','Shooter':'Shooter, all kinds',...STATE},FILTER=['genre','state','rating','ai'];
+const fits={group:(p,v)=>p.group===v,genre:kind,rating:(p,v)=>p.rating===v,state:(p,v)=>p.state===v,ai:(p,v)=>v==='no'?p.ai!=='AI-made':p.ai===v};
+// what is left when every filter but one is applied: the numbers of that one filter are counted there, so they always match the list
+const left=(list,but)=>list.filter(p=>['group',...FILTER].every(k=>k===but||!S[k]||fits[k](p,S[k])));
+function counts(list){for(const k of FILTER){const a=left(list,k);for(const o of $('#'+k).options){const n=o.value?a.filter(p=>fits[k](p,o.value)).length:a.length;o.textContent=o.dataset.t+' ('+n.toLocaleString('en')+')';o.disabled=!n&&o.value!==S[k]}}
+ const a=left(list,'group');for(const b of $('#groups').children){const n=b.value?a.filter(p=>p.group===b.value).length:a.length;b.lastChild.textContent=n.toLocaleString('en')}
+ const on=S.q||S.group||FILTER.some(k=>S[k]),f=$('#found');f.hidden=!on;if(on){const c=el('button',{type:'button'},'Clear all filters');c.onclick=()=>{S.q=S.group='';$('#q').value='';for(const k of FILTER)S[k]=$('#'+k).value='';for(const x of $('#groups').children)x.setAttribute('aria-pressed',!x.value);pick()};f.replaceChildren(shown.length.toLocaleString('en')+(shown.length===1?' port':' ports')+' found',c)}}
 function pick(){const w=S.q.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/\s+/).filter(Boolean);
- shown=P.filter(p=>(!S.group||p.group===S.group)&&(!S.genre||kind(p,S.genre))&&(!S.rating||p.rating===S.rating)&&(!S.state||p.state===S.state)&&(!S.ai||(S.ai==='no'?p.ai!=='AI-made':p.ai===S.ai))&&w.every(x=>p.find.includes(x)));
- const k=S.sort;shown.sort(k==='name'?(a,b)=>a.key<b.key?-1:1:k==='stars'?(a,b)=>b.stars-a.stars:k==='year'?(a,b)=>(b.year||0)-(a.year||0):k==='old'?(a,b)=>(a.year||9999)-(b.year||9999):(a,b)=>(b[k]||b.date||'')<(a[k]||a.date||'')?-1:1);draw()}
+ const list=P.filter(p=>w.every(x=>p.find.includes(x)));shown=left(list);counts(list);
+ const k=S.sort;shown.sort(k==='name'?(a,b)=>a.key<b.key?-1:1:k==='stars'?(a,b)=>b.stars-a.stars:k==='year'?(a,b)=>(b.year||0)-(a.year||0):k==='old'?(a,b)=>(a.year||9999)-(b.year||9999):k==='mb'?(a,b)=>(a.mb||1e9)-(b.mb||1e9)||(a.key<b.key?-1:1):(a,b)=>(b[k]||b.date||'')<(a[k]||a.date||'')?-1:1);draw()}
 function draw(){const o=$('#out');o.replaceChildren();done=0;watch&&watch.disconnect();
  $('#view').textContent=S.table?'Show as bubbles':'Show as a table';
  if(!shown.length){o.append(el('p',{id:'none'},'No port found. If you know one, ',el('a',{href:'https://github.com/ShadowKingPSV/VitaPorts/issues/new?template=add.yml'},'add it to the list'),'.'));return}
- let box=o;if(S.table){box=el('tbody');o.append(el('table',{},el('thead',{},el('tr',{},...['','Game','By','You need','Version','Updated','AI'].map(t=>el('th',{scope:'col'},t)))),box))}
+ let box=o;if(S.table){box=el('tbody');o.append(el('table',{className:S.sort==='mb'?'bysize':''},el('thead',{},el('tr',{},...['','Game','By','You need','Space','Version','Updated','AI'].map(t=>el('th',{scope:'col'},t)))),box))}
  const end=el('div');o.append(end);const more=()=>{if(done<shown.length)(S.table?lines:rows)(box,end)};more();
  watch=new IntersectionObserver(e=>{if(e[0].isIntersecting){more();if(done<shown.length){watch.unobserve(end);watch.observe(end)}}},{rootMargin:'900px'});watch.observe(end)}
 function rows(box,end){const w=Math.min(box.clientWidth,1120)-24,small=w<620,cell=small?Math.floor(w/3):138,n=small?3:Math.floor(w/cell);
  document.documentElement.style.setProperty('--cell',cell+'px');for(let r=0;r<(small?14:9)&&done<shown.length;r++){box.k=(box.k||0);if(!done)box.k=0;const m=box.k++%2?n-1:n,d=el('div',{className:'row'});
  for(const p of shown.slice(done,done+m)){const b=el('button',{type:'button',className:'bubble'+(S.sort!=='created'&&fresh(p)?' new':'')},face(p),el('b',{},p.name));b.onclick=()=>open(p);d.append(b)}done+=m;box.insertBefore(d,end)}}
-function lines(box){for(const p of shown.slice(done,done+80)){const b=el('button',{type:'button'},p.name),r=el('tr',{},el('td',{},face(p)),el('td',{},b),el('td',{},p.by),el('td',{},p.needs||''),el('td',{},p.version),el('td',{},day(p.date)),el('td',{},p.ai));
+function lines(box){for(const p of shown.slice(done,done+80)){const b=el('button',{type:'button'},p.name),r=el('tr',{},el('td',{},face(p)),el('td',{},b),el('td',{},p.by),el('td',{},p.needs||''),el('td',{className:'day'},p.mb?p.size.replace('About ','').replace(/ \(.*/,''):''),el('td',{},p.version),el('td',{className:'day'},day(p.date,3)),el('td',{},p.ai));
  r.dataset.id=p.id;r.onclick=()=>open(p);box.append(r)}done+=80}
 function open(p,push=true){const b=$('#body');b.replaceChildren();const g=G.find(x=>x[0]===p.group);
  b.append(el('div',{className:'head'},face(p),el('div',{},el('h2',{id:'title'},p.name),el('p',{},'by '+p.by))));
@@ -144,7 +153,7 @@ function open(p,push=true){const b=$('#body');b.replaceChildren();const g=G.find
   const dots=()=>{d.replaceChildren();if(s.children.length>1)[...s.children].forEach((_,k)=>{const c=el('button',{type:'button',ariaLabel:'Picture '+(k+1)});c.onclick=()=>go(k);d.append(c)});mark()};
   p.shots.forEach((u,k)=>{const i=el('img',{alt:'Screenshot '+(k+1)+' of '+p.name,loading:k?'lazy':'eager',decoding:'async',draggable:false});i.onerror=()=>{i.remove();s.children.length?dots():t.remove()};i.src=u;s.append(i)});
   s.onscroll=mark;s.onkeydown=e=>{const m={ArrowRight:1,ArrowLeft:-1}[e.key];if(m){e.preventDefault();go(at()+m)}};dots();b.append(t)}
- const f=el('dl');for(const [k,v] of [['Original game',p.game||p.year?(p.game||p.name)+(p.year?' ('+p.year+')':''):''],['Genre',p.genres.join(', ')],['Age rating (ESRB)',p.rating],['You need',need(p)],['State',STATE[p.state]||'Nothing stated'],['Version',p.version],['Updated',p.closed?'Closed by its author':day(p.date)],['AI',p.ai||'Nothing stated']])if(v)f.append(el('div',{},el('dt',{},k),el('dd',{},v)));b.append(f);
+ const f=el('dl');for(const [k,v] of [['Original game',p.game||p.year?(p.game||p.name)+(p.year?' ('+p.year+')':''):''],['Genre',p.genres.join(', ')],['Age rating (ESRB)',p.rating],['You need',need(p)],['Space needed',p.size||(p.group==='free'?'':'Nothing stated')],['Download',p.vpk?p.vpk+' (the port itself)':''],['State',STATE[p.state]||'Nothing stated'],['Version',p.version],['Updated',p.closed?'Closed by its author':day(p.date)],['AI',p.ai||'Nothing stated']])if(v)f.append(el('div',{},el('dt',{},k),el('dd',{},v)));b.append(f);
  const t=el('div',{className:'text'});if(p.about)t.append(el('p',{},p.about));if(p.quote)t.append(el('h3',{},'The author says'+(p.about_version?' about '+p.about_version:'')),el('p',{},p.quote));if(p.requirements)t.append(el('h3',{},'Before you install'),el('p',{},p.requirements));b.append(t);
  b.append(el('div',{className:'go'},p.repo||p.page?el('a',{className:'main',href:p.repo?'https://github.com/'+p.repo:p.page,target:'_blank',rel:'noopener'},p.repo||!p.page.includes('/vitadb/')?'Open the page of the port':'Open its page in VitaDB'):el('span',{},'Its author has no public page. VitaDB and NeoVitaDB on the console install it.'),video(p.game||p.name,' gameplay','See the game on YouTube'),video(p.game||p.name,' PS Vita port','See it on a Vita')));
  const a=$('#area');a.open||a.showModal();a.scrollTop=0;push&&history.replaceState(0,'','#'+encodeURIComponent(p.id))}
@@ -155,10 +164,11 @@ if('serviceWorker' in navigator&&location.protocol==='https:'||location.hostname
 let old=innerWidth;addEventListener('resize',()=>{if(innerWidth!==old){old=innerWidth;S.table||draw()}});
 fetch('ports.json').then(r=>r.json()).then(d=>{G=d.groups;P=d.ports;for(const p of P){p.key=p.name.toLowerCase().replace(/^(the|a) /,'');p.genres=p.genres||[];p.find=(p.name+' '+(p.game||'')+' '+p.by+' '+p.needs).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
  $('#lead').textContent=P.length.toLocaleString('en')+' game ports for the PlayStation Vita, with their authors, what you need to play them and their latest release.';$('#when').textContent='Updated on '+day(d.updated)+'. ';
- const n=$('#groups');for(const [k,t] of [['','All'],...G]){const c=k?P.filter(p=>p.group===k).length:P.length,b=el('button',{type:'button'},k?t.replace(/ games$/,'').replace('Console, handheld and arcade','Console and arcade').replace('Games that need other files','Other files'):t,el('span',{},c.toLocaleString('en')));b.setAttribute('aria-pressed',!k);
+ const n=$('#groups');for(const [k,t] of [['','All'],...G]){const c=k?P.filter(p=>p.group===k).length:P.length,b=el('button',{type:'button',value:k},k?t.replace(/ games$/,'').replace('Console, handheld and arcade','Console and arcade').replace('Games that need other files','Other files'):t,el('span',{},c.toLocaleString('en')));b.setAttribute('aria-pressed',!k);
  b.onclick=()=>{S.group=k;[...n.children].forEach(x=>x.setAttribute('aria-pressed',x===b));pick()};n.append(b)}
- const count=(k,list)=>{for(const t of list){const c=P.filter(p=>k==='genre'?kind(p,t):p[k]===t).length;if(c)$('#'+k).append(el('option',{value:t},({'First-person shooter':'First-person shooter / FPS','Shooter':'Shooter, all kinds',...STATE}[t]||t)+' ('+c+')'))}};
+ const count=(k,list)=>{for(const t of list){const c=P.filter(p=>k==='genre'?kind(p,t):p[k]===t).length;if(c)$('#'+k).append(el('option',{value:t},NAMES[t]||t))}};
  count('genre',[...new Set(P.flatMap(p=>p.genres))].sort());count('state',Object.keys(STATE));count('rating',['Everyone','Everyone 10+','Teen','Mature 17+','Adults Only 18+']);
+ for(const k of FILTER)for(const o of $('#'+k).options)o.dataset.t=o.textContent;
  const u=new URLSearchParams(location.search);if(u.get('q')){S.q=u.get('q');$('#q').value=S.q}if(u.get('view')==='table')S.table=true;pick();
  const h=decodeURIComponent(location.hash.slice(1)),p=h&&P.find(x=>x.id===h);p&&open(p,false)}).catch(()=>{$('#out').append(el('p',{id:'none'},'The list did not load. Reload the page, or read it on GitHub.'))});
 </script>

@@ -44,6 +44,12 @@ body:
         - Made with AI
     validations:
       required: true
+  - type: input
+    id: size
+    attributes:
+      label: Space needed on the memory card
+      description: About how much the port and the game files take. Leave it empty if you do not know.
+      placeholder: 1.3 GB
   - type: textarea
     id: more
     attributes:
