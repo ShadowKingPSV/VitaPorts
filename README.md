@@ -3,12 +3,12 @@
 <p align="center"><a href="https://shadowkingpsv.github.io/VitaPorts/"><img src="docs/banner.png" alt="VitaPorts: every game port for the PlayStation Vita" width="838"></a></p>
 
 <p align="center">
-<b>1242 ports</b> &nbsp;·&nbsp; updated 30 December 2026 &nbsp;·&nbsp; <a href="https://shadowkingpsv.github.io/VitaPorts/"><b>open the website</b></a> to search, filter by genre, state or age rating and see pictures
+<b>1243 ports</b> &nbsp;·&nbsp; updated 31 December 2026 &nbsp;·&nbsp; <a href="https://shadowkingpsv.github.io/VitaPorts/"><b>open the website</b></a> to search, filter by genre, state or age rating and see pictures
 </p>
 
 <table>
 <tr><td width="279" align="center"><a href="#new">✨ New ports</a><br>the last 15</td><td width="279" align="center"><a href="#updated">🔄 Latest updates</a><br>the last 15</td><td width="279" align="center"><a href="#android">📱 Android games</a><br>302</td></tr>
-<tr><td width="279" align="center"><a href="#pc">🖥️ PC games</a><br>360</td><td width="279" align="center"><a href="#console">🎮 Console, handheld and arcade games</a><br>186</td><td width="279" align="center"><a href="#ios">🍎 iOS games</a><br>51</td></tr>
+<tr><td width="279" align="center"><a href="#pc">🖥️ PC games</a><br>361</td><td width="279" align="center"><a href="#console">🎮 Console, handheld and arcade games</a><br>186</td><td width="279" align="center"><a href="#ios">🍎 iOS games</a><br>51</td></tr>
 <tr><td width="279" align="center"><a href="#own">📂 Games that need other files</a><br>53</td><td width="279" align="center"><a href="#free">🧩 Other ports</a><br>284</td><td width="279" align="center"><a href="#older">🗃️ Ports without a page</a><br>6</td></tr>
 </table>
 
@@ -469,6 +469,7 @@ You need the files of your own PC copy.
 <tr><td><a href="https://github.com/SonicMastr/Doki-Doki-Literature-Club-Vita">Doki Doki Literature Club</a></td><td>SonicMastr</td><td>PC</td><td>v1.01</td><td>⚪ 2021‑09‑15</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/Rinnegatamante/Doom64EX">Doom64EX</a></td><td>Rinnegatamante</td><td>PC, N64</td><td>v.1.0.1</td><td>⚪ 2022‑09‑16</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/enriquesomolinos/dRally-vita">dRally</a></td><td>enriquesomolino​s</td><td>PC</td><td>0.3</td><td>🟡 2026‑08‑24</td><td align="center"></td></tr>
+<tr><td><a href="https://github.com/elmnt22/vita-driv3r">Driv3r</a></td><td>elmnt22</td><td>PC</td><td></td><td>🟢 2026‑12‑30</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/xob0t/drl-vita">DRL / Jupiter Hell Classic</a></td><td>xob0t</td><td>PC</td><td>v1.2.0</td><td>🟢 2026‑12‑24</td><td align="center"></td></tr>
 <tr><td><a href="https://www.rinnegatamante.eu/vitadb/#/info/1287">Dropsy</a></td><td>LordChickenBlas​ter</td><td>PC</td><td>v.1.02</td><td>⚪ 2025‑07‑26</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/ShayVD/duke-nukem-advance-tc-vita">Duke Nukem Advance</a></td><td>ShayVD</td><td>PC</td><td>v1.0</td><td>🟢 2026‑10‑29</td><td align="center">✍️</td></tr>
@@ -628,7 +629,7 @@ You need the files of your own PC copy.
 <tr><td><a href="https://github.com/HenryKun55/igi-vita">Project IGI</a></td><td>HenryKun55</td><td>PC</td><td>v0.5.0</td><td>🟢 2026‑10‑13</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/soymarc351-wq/Project-Zomboid-Vita">Project Zomboid</a></td><td>soymarc351-wq</td><td>PC</td><td>Alpha 1</td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/samicocm12/pukey-vita">PUKEY GODDESS SHOT TRICK</a></td><td>samicocm12</td><td>PC</td><td>v1.06</td><td>🟢 2026‑12‑30</td><td align="center">🤖</td></tr>
-<tr><td><a href="https://github.com/Jenova776/pukey-goddess-vita">PUKEY GODDESS SHOT TRICK</a></td><td>Jenova776</td><td>PC</td><td>v1.1.3</td><td>🟢 2026‑12‑29</td><td align="center"></td></tr>
+<tr><td><a href="https://github.com/Jenova776/pukey-goddess-vita">PUKEY GODDESS SHOT TRICK</a></td><td>Jenova776</td><td>PC</td><td>v1.1.4</td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/PatnosDD/Punch-Club-Ps-Vita">Punch Club</a></td><td>PatnosDD</td><td>PC</td><td>V1.0</td><td>⚪ 2025‑09‑18</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/HenryKun55/punisher-vita">The Punisher</a></td><td>HenryKun55</td><td>PC</td><td>v0.8.1</td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/PatnosDD/Pureya-PS-VITA">Pureya</a></td><td>PatnosDD</td><td>PC</td><td>v1.0</td><td>⚪ 2024‑09‑19</td><td align="center"></td></tr>
@@ -1039,7 +1040,7 @@ The page of the port says which ones.
 <tr><td><a href="https://github.com/deathkiller/jazz2-native">Jazz² Resurrection</a></td><td>deathkiller</td><td>see page</td><td></td><td>🟢 2026‑12‑30</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/DrakonPL/JellyCar">JellyCar</a></td><td>DrakonPL</td><td>see page</td><td>1.1</td><td>⚪ 2020‑03‑22</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/Buyukcaglar/jungle-strike">Jungle Strike (Genesis version)</a></td><td>Buyukcaglar</td><td>see page</td><td>v1.0</td><td>🟢 2026‑12‑23</td><td align="center">🤖</td></tr>
-<tr><td><a href="https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita">Knights and Merchants</a></td><td>podlezlpetzr</td><td>see page</td><td>v1.0</td><td>🟢 2026‑12‑28</td><td align="center"></td></tr>
+<tr><td><a href="https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita">Knights and Merchants</a></td><td>podlezlpetzr</td><td>see page</td><td>v1.1</td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/isledecomp/isle-portable">LEGO Island</a></td><td>isledecomp</td><td>see page</td><td></td><td>🟢 2026‑12‑30</td><td align="center"></td></tr>
 <tr><td><a href="https://github.com/Pinol0/LISA-Vita">LISA: The Joyful</a></td><td>Pinol0</td><td>see page</td><td></td><td>🟢 2026‑11‑15</td><td align="center">✍️</td></tr>
 <tr><td><a href="https://github.com/Pinol0/LISA-Vita">LISA: The Painful</a></td><td>Pinol0</td><td>see page</td><td></td><td>🟢 2026‑11‑15</td><td align="center">✍️</td></tr>
