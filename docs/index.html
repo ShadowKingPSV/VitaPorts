@@ -44,6 +44,7 @@ main{max-width:1120px;margin:0 auto;padding:30px 12px 60px}
 .face::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(75% 48% at 50% 7%,#ffffff8c,#fff0 72%);box-shadow:inset 0 -5px 10px #0000002e,inset 0 0 0 1.5px #ffffff52}
 .bubble:hover .face{transform:translateY(-4px)}
 .bubble b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:500;font-size:14px;line-height:1.25;text-shadow:0 1px 3px #04283acc}
+.bubble small{display:block;margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;line-height:1.3;text-shadow:0 1px 3px #04283acc}
 .bubble.new b::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--coral);margin-right:6px}
 table{width:100%;border-collapse:collapse;background:var(--sheet);color:var(--ink);border-radius:18px;overflow:hidden;font-size:15px}
 th{text-align:left;font-weight:800;padding:13px 14px;border-bottom:2px solid var(--line)}
@@ -143,7 +144,7 @@ function draw(){const o=$('#out');o.replaceChildren();done=0;watch&&watch.discon
  watch=new IntersectionObserver(e=>{if(e[0].isIntersecting){more();if(done<shown.length){watch.unobserve(end);watch.observe(end)}}},{rootMargin:'900px'});watch.observe(end)}
 function rows(box,end){const w=Math.min(box.clientWidth,1120)-24,small=w<620,cell=small?Math.floor(w/3):138,n=small?3:Math.floor(w/cell);
  document.documentElement.style.setProperty('--cell',cell+'px');for(let r=0;r<(small?14:9)&&done<shown.length;r++){box.k=(box.k||0);if(!done)box.k=0;const m=box.k++%2?n-1:n,d=el('div',{className:'row'});
- for(const p of shown.slice(done,done+m)){const b=el('button',{type:'button',className:'bubble'+(S.sort!=='created'&&fresh(p)?' new':'')},face(p),el('b',{},p.name));b.onclick=()=>open(p);d.append(b)}done+=m;box.insertBefore(d,end)}}
+ for(const p of shown.slice(done,done+m)){const b=el('button',{type:'button',className:'bubble'+(S.sort!=='created'&&fresh(p)?' new':'')},face(p),el('b',{},p.name),p.twin?el('small',{},'by '+p.by):null);b.onclick=()=>open(p);d.append(b)}done+=m;box.insertBefore(d,end)}}
 function lines(box){for(const p of shown.slice(done,done+80)){const b=el('button',{type:'button'},p.name),r=el('tr',{},el('td',{},face(p)),el('td',{},b),el('td',{},p.by),el('td',{},p.needs||''),el('td',{className:'day'},p.mb?p.size.replace('About ','').replace(/ \(.*/,''):''),el('td',{},p.version),el('td',{className:'day'},day(p.date,3)),el('td',{},p.ai));
  r.dataset.id=p.id;r.onclick=()=>open(p);box.append(r)}done+=80}
 function open(p,push=true){const b=$('#body');b.replaceChildren();const g=G.find(x=>x[0]===p.group);
@@ -162,7 +163,7 @@ let wait;$('#q').oninput=e=>{clearTimeout(wait);wait=setTimeout(()=>{S.q=e.targe
 $('#sort').onchange=e=>{S.sort=e.target.value;pick()};for(const k of ['ai','genre','rating','state'])$('#'+k).onchange=e=>{S[k]=e.target.value;pick()};$('#view').onclick=()=>{S.table=!S.table;draw()};
 if('serviceWorker' in navigator&&location.protocol==='https:'||location.hostname==='127.0.0.1')navigator.serviceWorker?.register('sw.js').catch(()=>{});
 let old=innerWidth;addEventListener('resize',()=>{if(innerWidth!==old){old=innerWidth;S.table||draw()}});
-fetch('ports.json').then(r=>r.json()).then(d=>{G=d.groups;P=d.ports;for(const p of P){p.key=p.name.toLowerCase().replace(/^(the|a) /,'');p.genres=p.genres||[];p.find=(p.name+' '+(p.game||'')+' '+p.by+' '+p.needs).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+fetch('ports.json').then(r=>r.json()).then(d=>{G=d.groups;P=d.ports;const names={};for(const p of P){const k=p.name.trim().toLowerCase();names[k]=(names[k]||0)+1}for(const p of P){p.twin=names[p.name.trim().toLowerCase()]>1;p.key=p.name.toLowerCase().replace(/^(the|a) /,'');p.genres=p.genres||[];p.find=(p.name+' '+(p.game||'')+' '+p.by+' '+p.needs).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
  $('#lead').textContent=P.length.toLocaleString('en')+' game ports for the PlayStation Vita, with their authors, what you need to play them and their latest release.';$('#when').textContent='Updated on '+day(d.updated)+'. ';
  const n=$('#groups');for(const [k,t] of [['','All'],...G]){const c=k?P.filter(p=>p.group===k).length:P.length,b=el('button',{type:'button',value:k},k?t.replace(/ games$/,'').replace('Console, handheld and arcade','Console and arcade').replace('Games that need other files','Other files'):t,el('span',{},c.toLocaleString('en')));b.setAttribute('aria-pressed',!k);
  b.onclick=()=>{S.group=k;[...n.children].forEach(x=>x.setAttribute('aria-pressed',x===b));pick()};n.append(b)}
